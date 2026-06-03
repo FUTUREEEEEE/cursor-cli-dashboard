@@ -43,7 +43,7 @@
 ### Install | 安装
 
 ```bash
-git clone https://github.com/<your-username>/cursor-cli-dashboard.git
+git clone https://github.com/FUTUREEEEEE/cursor-cli-dashboard.git
 cd cursor-cli-dashboard
 
 pip install -e .
