@@ -1,0 +1,5 @@
+[
+  {"role": "user", "message": {"content": [{"type": "text", "text": "汇报进度"}]}},
+  {"role": "assistant", "message": {"content": [{"type": "text", "text": "[REDACTED]"}, {"type": "tool_use", "name": "Shell"}]}},
+  {"role": "assistant", "message": {"content": [{"type": "text", "text": "[REDACTED]"}, {"type": "tool_use", "name": "Shell"}]}}
+]

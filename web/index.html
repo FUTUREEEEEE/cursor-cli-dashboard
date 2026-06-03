@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cursor Agent Dashboard</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Cursor Agent Dashboard</h1>
+    <div class="stats">
+      <span id="active-count">0</span> active /
+      <span id="total-count">0</span> total
+    </div>
+    <div class="controls">
+      <select id="workspace-filter">
+        <option value="Data,home-XiaqiangTang" selected>Data + home</option>
+        <option value="Data">Data only</option>
+        <option value="">All workspaces</option>
+      </select>
+      <label class="show-all"><input type="checkbox" id="all-workspaces" /> 含历史 workspace</label>
+      <button id="refresh-btn" type="button">Refresh</button>
+    </div>
+  </header>
+  <main id="agents-grid"></main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

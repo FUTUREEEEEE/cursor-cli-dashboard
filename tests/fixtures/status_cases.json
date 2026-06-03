@@ -1,0 +1,71 @@
+[
+  {
+    "name": "toolemu_pending_shell",
+    "session_name": "ToolEmu Agent",
+    "record": {"session_id": "fa75885a-044f-4faf-af35-380f38f176e5", "events": []},
+    "scanned": {
+      "transcript_mtime": 1360.0,
+      "pending_tool": true,
+      "lines": [
+        {"role": "user", "message": {"content": [{"type": "text", "text": "run"}]}},
+        {"role": "assistant", "message": {"content": [{"type": "tool_use", "name": "Shell"}]}}
+      ]
+    },
+    "now": 1400.0,
+    "expect": "working"
+  },
+  {
+    "name": "safetybench_ctrl_c_interrupted",
+    "session_name": "SafetyBench Guide",
+    "record": {"session_id": "1a55b92d-a784-49ca-83f9-16754329f071", "events": []},
+    "scanned": {
+      "transcript_mtime": 1100.0,
+      "pending_tool": false,
+      "lines": [
+        {"role": "user", "message": {"content": [{"type": "text", "text": "汇报进度"}]}},
+        {"role": "assistant", "message": {"content": [{"type": "tool_use", "name": "Shell"}]}}
+      ]
+    },
+    "now": 1200.0,
+    "expect": "stopped"
+  },
+  {
+    "name": "long_shell_over_5min",
+    "record": {"session_id": "fa75885a-044f-4faf-af35-380f38f176e5", "events": []},
+    "scanned": {
+      "transcript_mtime": 4500.0,
+      "pending_tool": true,
+      "lines": [
+        {"role": "user", "message": {"content": [{"type": "text", "text": "run"}]}},
+        {
+          "role": "assistant",
+          "message": {
+            "content": [
+              {
+                "type": "tool_use",
+                "name": "Shell",
+                "input": {"command": "sleep 100", "block_until_ms": 120000}
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "now": 5000.0,
+    "expect": "working"
+  },
+  {
+    "name": "fresh_transcript_with_reply",
+    "record": {"session_id": "a", "events": []},
+    "scanned": {
+      "transcript_mtime": 1780.0,
+      "pending_tool": false,
+      "lines": [
+        {"role": "user", "message": {"content": [{"type": "text", "text": "hi"}]}},
+        {"role": "assistant", "message": {"content": [{"type": "text", "text": "done"}]}}
+      ]
+    },
+    "now": 1800.0,
+    "expect": "working"
+  }
+]
