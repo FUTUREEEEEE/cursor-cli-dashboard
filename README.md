@@ -131,6 +131,16 @@ PYTHONPATH=src python3 -m pytest tests/ -q
 
 ---
 
+## Publish to GitHub | 发布到 GitHub
+
+1. 将前端截图保存为 **`docs/dashboard.png`**
+2. 登录 GitHub CLI：`gh auth login -h github.com -p ssh -w`
+3. 执行：`./scripts/publish-github.sh`
+
+将创建公开仓库：<https://github.com/FUTUREEEEEE/cursor-cli-dashboard>
+
+---
+
 ## License
 
 MIT
